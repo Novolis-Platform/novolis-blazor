@@ -8,6 +8,6 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" />
-    <LibraryReference Include="Novolis.Blazor.GraphicalProfile" />
+    <ProjectReference Include="..\Novolis.Blazor.GraphicalProfile\Novolis.Blazor.GraphicalProfile.csproj" />
   </ItemGroup>
 </Project>
